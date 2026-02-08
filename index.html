@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
+<head><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cubazon Marketplace</title>
@@ -10,7 +11,7 @@ body {
     font-family: Arial, sans-serif;
     background-color: #f3f3f3;
 }
-
+rahigrvlhvfloljfeqbj
 header {
     background-color: #0f1111;
     color: white;
@@ -110,29 +111,33 @@ nav a {
 </div>
 
 <div class="section">
-    <h2>Membresías</h2>
-
-    <div class="membership-box">
-        <h3>Membresía Cuba</h3>
-        <p>50 CUP mensuales</p>
-        <p>Pagar por Transfermóvil al número: <strong>AQUÍ_TU_NÚMERO</strong></p>
-        <a class="button" href="#">Pagar por Transfermóvil</a>
-    </div>
-
-    <div class="membership-box">
-        <h3>Membresía Internacional</h3>
-        <p>$0.50 USD por Zelle</p>
-        <p>Enviar pago a: <strong>TU_CORREO_ZELLE</strong></p>
-        <a class="button" href="#">Pagar por Zelle</a>
-    </div>
-
-    <div class="membership-box">
-        <h3>Mensajería Europa</h3>
-        <p>€0.50 EUR</p>
-        <p>Contacto para pago en Euros</p>
-        <a class="button" href="#">Pagar en Euros</a>
+    
     </div>
 </div>
+<script>
+  // Inicializar Supabase con las credenciales de tu proyecto
+  const supabaseUrl = 'https://rahigrvlhvflojfeqbj.supabase.co';  // Sustituye por tu URL de Supabase
+  const supabaseKey = 'YOUR_PUBLIC_ANON_KEY';  // Sustituye por tu clave pública de Supabase
+  const supabase = supabase.createClient(supabaseUrl, supabaseKey);
+
+  // Ejemplo: Insertar un usuario a la base de datos
+  async function insertUser() {
+    const { data, error } = await supabase
+      .from('users')  // Asegúrate de que la tabla que estás usando se llama 'users' o el nombre que hayas elegido
+      .insert([
+        { name: 'Usuario ejemplo', email: 'usuario@ejemplo.com' }
+      ]);
+
+    if (error) {
+      console.error('Error al insertar usuario:', error);
+    } else {
+      console.log('Usuario insertado:', data);
+    }
+  }
+
+  // Llamar a la función de insertar usuario
+  window.onload = insertUser; // Este código se ejecutará cuando la página cargue
+</script>
 
 <div class="section">
     <h2>Publica tu Producto</h2>
@@ -167,3 +172,4 @@ nav a {
 
 </body>
 </html>
+
