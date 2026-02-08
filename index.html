@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cubazon Marketplace</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+header {
+    background-color: #0f1111;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: #ff9900;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+.hero {
+    background: linear-gradient(90deg, #002A8F, #CF142B);
+    color: white;
+    padding: 40px;
+    text-align: center;
+}
+
+.section {
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.membership-box {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #ff9900;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.footer {
+    background: #0f1111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Cubazon</h1>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Publicar</a>
+        <a href="#">Membresía</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<div class="hero">
+    <h2>Compra y Vende Dentro y Fuera de Cuba</h2>
+    <p>Marketplace profesional con pagos directos entre usuarios.</p>
+</div>
+
+<div class="section">
+    <h2>Membresías</h2>
+
+    <div class="membership-box">
+        <h3>Membresía Cuba</h3>
+        <p>50 CUP mensuales</p>
+        <p>Pagar por Transfermóvil al número: <strong>AQUÍ_TU_NÚMERO</strong></p>
+        <a class="button" href="#">Pagar por Transfermóvil</a>
+    </div>
+
+    <div class="membership-box">
+        <h3>Membresía Internacional</h3>
+        <p>$0.50 USD por Zelle</p>
+        <p>Enviar pago a: <strong>TU_CORREO_ZELLE</strong></p>
+        <a class="button" href="#">Pagar por Zelle</a>
+    </div>
+
+    <div class="membership-box">
+        <h3>Mensajería Europa</h3>
+        <p>€0.50 EUR</p>
+        <p>Contacto para pago en Euros</p>
+        <a class="button" href="#">Pagar en Euros</a>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Publica tu Producto</h2>
+    <p>Incluye tu precio y tu número de Transfermóvil o EnZona.</p>
+    <a class="button" href="#">Subir Producto</a>
+</div>
+
+<div class="section">
+    <h2>Últimos Productos</h2>
+    <div class="products">
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300" alt="Producto">
+            <h4>Teléfono Móvil</h4>
+            <p>25,000 CUP</p>
+            <p>Pagar por Transfermóvil</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300" alt="Producto">
+            <h4>Zapatillas</h4>
+            <p>4,500 CUP</p>
+            <p>Contacto directo con vendedor</p>
+        </div>
+
+    </div>
+</div>
+
+<div class="footer">
+    <p>© 2026 Cubazon Marketplace - Plataforma Independiente</p>
+</div>
+
+</body>
+</html>
